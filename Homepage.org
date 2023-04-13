@@ -1,0 +1,5 @@
+Welcome to the dotfiles wiki!
+
+* Where to start
+
+Maybe one of the configuration files I have interested you, I'll explan step by step every one of the configurations and dependencies to accomplish a nice usage :smile: 
